@@ -1,6 +1,6 @@
 # Agentic CareerPilot 🚀
 
-An evolving collection of Agentic AI experiments, practical assignments, and project development work, with a focus on building intelligent applications and exploring real-world AI solutions.
+An evolving collection of Agentic AI experiments, practical assignments and project development work, with a focus on building intelligent applications and exploring real-world AI solutions.
 
 ## 📌 About the Repository
 
